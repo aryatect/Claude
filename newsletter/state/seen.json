@@ -100,7 +100,8 @@
     "Agentic code review",
     "Personal Intelligence",
     "Agent gateway",
-    "Agent OS"
+    "Agent OS",
+    "Hallucination"
   ],
   "news": [
     {
@@ -927,7 +928,27 @@
       "headline": "CNBC: AI shopping agents are growing, but Amazon and others block or limit them",
       "label": "JUDGEMENT",
       "date": "2026-11-28"
+    },
+    {
+      "headline": "Rumors say AI labs may be holding back math results too dangerous to publish",
+      "label": "RUMOR",
+      "date": "2026-11-30"
+    },
+    {
+      "headline": "Trump says SEC will soon mandate the term 'super intelligence'",
+      "label": "RUMOR",
+      "date": "2026-11-30"
+    },
+    {
+      "headline": "Anthropic denies that Claude is 'trained to sabotage work'",
+      "label": "RUMOR",
+      "date": "2026-11-30"
+    },
+    {
+      "headline": "Bloomberg: Amazon's AI chip push sets it on a course to compete with Nvidia",
+      "label": "RUMOR",
+      "date": "2026-11-30"
     }
   ],
-  "last_sent": "2026-11-28"
+  "last_sent": "2026-11-30"
 }
