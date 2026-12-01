@@ -101,7 +101,8 @@
     "Personal Intelligence",
     "Agent gateway",
     "Agent OS",
-    "Hallucination"
+    "Hallucination",
+    "Sovereign AI"
   ],
   "news": [
     {
@@ -865,11 +866,6 @@
       "date": "2026-11-23"
     },
     {
-      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
-      "label": "FACT",
-      "date": "2026-11-24"
-    },
-    {
       "headline": "Amazon to buy Decart's AI optimization tech and hire its team for a reported $7.5 billion",
       "label": "FACT",
       "date": "2026-11-24"
@@ -948,7 +944,22 @@
       "headline": "Bloomberg: Amazon's AI chip push sets it on a course to compete with Nvidia",
       "label": "RUMOR",
       "date": "2026-11-30"
+    },
+    {
+      "headline": "China restricts exports of advanced humanoid robots and related AI tech from Dec 29",
+      "label": "FACT",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
+      "label": "FACT",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "India-led $27M round backs Soket AI, which releases open-weight Eka-1 model",
+      "label": "RUMOR",
+      "date": "2026-12-01"
     }
   ],
-  "last_sent": "2026-11-30"
+  "last_sent": "2026-12-01"
 }
