@@ -102,7 +102,8 @@
     "Agent gateway",
     "Agent OS",
     "Hallucination",
-    "Sovereign AI"
+    "Sovereign AI",
+    "Disaggregated inference"
   ],
   "news": [
     {
@@ -951,15 +952,30 @@
       "date": "2026-12-01"
     },
     {
-      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
-      "label": "FACT",
-      "date": "2026-12-01"
-    },
-    {
       "headline": "India-led $27M round backs Soket AI, which releases open-weight Eka-1 model",
       "label": "RUMOR",
       "date": "2026-12-01"
+    },
+    {
+      "headline": "Nvidia and Cerebras team up on split-chip AI inference",
+      "label": "FACT",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "Nvidia announces Nemotron 4 open model family, led by Nemotron 4 Super in early 2027",
+      "label": "FACT",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "Canada takes government web service offline after AI-enabled hack",
+      "label": "FACT",
+      "date": "2026-12-02"
+    },
+    {
+      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
+      "label": "FACT",
+      "date": "2026-12-02"
     }
   ],
-  "last_sent": "2026-12-01"
+  "last_sent": "2026-12-02"
 }
