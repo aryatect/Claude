@@ -103,7 +103,8 @@
     "Agent OS",
     "Hallucination",
     "Sovereign AI",
-    "Disaggregated inference"
+    "Disaggregated inference",
+    "Autonomous AI hacker"
   ],
   "news": [
     {
@@ -927,11 +928,6 @@
       "date": "2026-11-28"
     },
     {
-      "headline": "Rumors say AI labs may be holding back math results too dangerous to publish",
-      "label": "RUMOR",
-      "date": "2026-11-30"
-    },
-    {
       "headline": "Trump says SEC will soon mandate the term 'super intelligence'",
       "label": "RUMOR",
       "date": "2026-11-30"
@@ -975,7 +971,27 @@
       "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
       "label": "FACT",
       "date": "2026-12-02"
+    },
+    {
+      "headline": "Rumors say AI labs may be holding back math results too dangerous to publish",
+      "label": "FACT",
+      "date": "2026-12-03"
+    },
+    {
+      "headline": "NSA and eight tech giants urge faster upgrade to post-quantum encryption",
+      "label": "FACT",
+      "date": "2026-12-03"
+    },
+    {
+      "headline": "Sanders declares AI a 'national emergency' and urges a pause on advanced AI",
+      "label": "FACT",
+      "date": "2026-12-03"
+    },
+    {
+      "headline": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
+      "label": "RUMOR",
+      "date": "2026-12-03"
     }
   ],
-  "last_sent": "2026-12-02"
+  "last_sent": "2026-12-03"
 }
