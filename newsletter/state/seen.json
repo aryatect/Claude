@@ -104,7 +104,8 @@
     "Hallucination",
     "Sovereign AI",
     "Disaggregated inference",
-    "Autonomous AI hacker"
+    "Autonomous AI hacker",
+    "Retrieval-augmented generation (RAG)"
   ],
   "news": [
     {
@@ -968,11 +969,6 @@
       "date": "2026-12-02"
     },
     {
-      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
-      "label": "FACT",
-      "date": "2026-12-02"
-    },
-    {
       "headline": "Rumors say AI labs may be holding back math results too dangerous to publish",
       "label": "FACT",
       "date": "2026-12-03"
@@ -991,7 +987,47 @@
       "headline": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
       "label": "RUMOR",
       "date": "2026-12-03"
+    },
+    {
+      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
+      "label": "FACT",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "Amazon releases Ergo, an open-weight model for coding and agents",
+      "label": "FACT",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "OpenAI reportedly behind its internal Q4 revenue target, WSJ says",
+      "label": "RUMOR",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "Trump AI task force and six AI firms reportedly set Dec 31 deadline for external auditors",
+      "label": "RUMOR",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "MiniMax launches M4 model tuned for Chinese chips",
+      "label": "RUMOR",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "King Charles launches AI principles with Nvidia, Anthropic, OpenAI and other leaders",
+      "label": "RUMOR",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "MI6 chief urges AI crisis hotlines between the West and China",
+      "label": "JUDGEMENT",
+      "date": "2026-12-06"
+    },
+    {
+      "headline": "FBI warns hackers are using AI to automate attacks on US agencies and companies",
+      "label": "RUMOR",
+      "date": "2026-12-06"
     }
   ],
-  "last_sent": "2026-12-03"
+  "last_sent": "2026-12-06"
 }
