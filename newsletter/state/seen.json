@@ -105,7 +105,8 @@
     "Sovereign AI",
     "Disaggregated inference",
     "Autonomous AI hacker",
-    "Retrieval-augmented generation (RAG)"
+    "Retrieval-augmented generation (RAG)",
+    "RLHF (reinforcement learning from human feedback)"
   ],
   "news": [
     {
@@ -1027,7 +1028,27 @@
       "headline": "FBI warns hackers are using AI to automate attacks on US agencies and companies",
       "label": "RUMOR",
       "date": "2026-12-06"
+    },
+    {
+      "headline": "OpenAI and Anthropic say newfound cryptography weaknesses are not an immediate threat",
+      "label": "FACT",
+      "date": "2026-12-08"
+    },
+    {
+      "headline": "NSA reportedly weighs limits on AI cryptography research; labs reportedly paused work",
+      "label": "RUMOR",
+      "date": "2026-12-08"
+    },
+    {
+      "headline": "OpenAI and AWS expand cyber-model access on Amazon Bedrock",
+      "label": "FACT",
+      "date": "2026-12-08"
+    },
+    {
+      "headline": "OpenAI says Canadian school shooter may have used Grok and other chatbots",
+      "label": "RUMOR",
+      "date": "2026-12-08"
     }
   ],
-  "last_sent": "2026-12-06"
+  "last_sent": "2026-12-08"
 }
