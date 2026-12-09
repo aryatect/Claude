@@ -106,7 +106,8 @@
     "Disaggregated inference",
     "Autonomous AI hacker",
     "Retrieval-augmented generation (RAG)",
-    "RLHF (reinforcement learning from human feedback)"
+    "RLHF (reinforcement learning from human feedback)",
+    "Neuralese"
   ],
   "news": [
     {
@@ -1048,7 +1049,22 @@
       "headline": "OpenAI says Canadian school shooter may have used Grok and other chatbots",
       "label": "RUMOR",
       "date": "2026-12-08"
+    },
+    {
+      "headline": "Microsoft president calls for AI safety laws and government checks on frontier models",
+      "label": "FACT",
+      "date": "2026-12-09"
+    },
+    {
+      "headline": "Anthropic reportedly bans use of Claude to research vulnerabilities in widely used encryption",
+      "label": "RUMOR",
+      "date": "2026-12-09"
+    },
+    {
+      "headline": "Court filing says ChatGPT generated violent scenarios for Tumbler Ridge shooter",
+      "label": "RUMOR",
+      "date": "2026-12-09"
     }
   ],
-  "last_sent": "2026-12-08"
+  "last_sent": "2026-12-09"
 }
