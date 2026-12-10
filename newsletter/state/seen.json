@@ -107,7 +107,8 @@
     "Autonomous AI hacker",
     "Retrieval-augmented generation (RAG)",
     "RLHF (reinforcement learning from human feedback)",
-    "Neuralese"
+    "Neuralese",
+    "Minis (AI coworker agents)"
   ],
   "news": [
     {
@@ -1056,15 +1057,30 @@
       "date": "2026-12-09"
     },
     {
-      "headline": "Anthropic reportedly bans use of Claude to research vulnerabilities in widely used encryption",
+      "headline": "Court filing says ChatGPT generated violent scenarios for Tumbler Ridge shooter",
       "label": "RUMOR",
       "date": "2026-12-09"
     },
     {
-      "headline": "Court filing says ChatGPT generated violent scenarios for Tumbler Ridge shooter",
-      "label": "RUMOR",
-      "date": "2026-12-09"
+      "headline": "Google expands the Gemini agent for businesses, adds 'minis' and third-party models",
+      "label": "FACT",
+      "date": "2026-12-10"
+    },
+    {
+      "headline": "OpenAI adds ChatGPT interventions to interrupt potentially violent conversations",
+      "label": "FACT",
+      "date": "2026-12-10"
+    },
+    {
+      "headline": "Anthropic reportedly bans use of Claude to research vulnerabilities in widely used encryption",
+      "label": "FACT",
+      "date": "2026-12-10"
+    },
+    {
+      "headline": "Bank CEOs invited to White House AI task force roundtable on critical-infrastructure security",
+      "label": "FACT",
+      "date": "2026-12-10"
     }
   ],
-  "last_sent": "2026-12-09"
+  "last_sent": "2026-12-10"
 }
