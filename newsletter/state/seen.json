@@ -108,7 +108,8 @@
     "Retrieval-augmented generation (RAG)",
     "RLHF (reinforcement learning from human feedback)",
     "Neuralese",
-    "Minis (AI coworker agents)"
+    "Minis (AI coworker agents)",
+    "Chip diversion"
   ],
   "news": [
     {
@@ -992,11 +993,6 @@
       "date": "2026-12-03"
     },
     {
-      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
-      "label": "FACT",
-      "date": "2026-12-06"
-    },
-    {
       "headline": "Amazon releases Ergo, an open-weight model for coding and agents",
       "label": "FACT",
       "date": "2026-12-06"
@@ -1080,7 +1076,27 @@
       "headline": "Bank CEOs invited to White House AI task force roundtable on critical-infrastructure security",
       "label": "FACT",
       "date": "2026-12-10"
+    },
+    {
+      "headline": "Nvidia says it will keep ownership of AI systems sold to overseas cloud operators",
+      "label": "FACT",
+      "date": "2026-12-11"
+    },
+    {
+      "headline": "Report says US probed Chinese spy plot aimed at Nvidia CEO; Nvidia calls contacts routine",
+      "label": "FACT",
+      "date": "2026-12-11"
+    },
+    {
+      "headline": "Britain reportedly seeks to broker a new-year AI safety accord between the US and China",
+      "label": "RUMOR",
+      "date": "2026-12-11"
+    },
+    {
+      "headline": "Nscale reportedly pauses West Virginia data center linked to Anthropic",
+      "label": "RUMOR",
+      "date": "2026-12-11"
     }
   ],
-  "last_sent": "2026-12-10"
+  "last_sent": "2026-12-11"
 }
