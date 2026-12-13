@@ -110,7 +110,8 @@
     "Neuralese",
     "Minis (AI coworker agents)",
     "Chip diversion",
-    "Preparedness Framework"
+    "Preparedness Framework",
+    "Transformer"
   ],
   "news": [
     {
@@ -1102,7 +1103,22 @@
       "headline": "Nscale reportedly pauses West Virginia data center linked to Anthropic",
       "label": "FACT",
       "date": "2026-12-12"
+    },
+    {
+      "headline": "Trump orders federal agencies to use frontier AI to find and fix cyber vulnerabilities",
+      "label": "RUMOR",
+      "date": "2026-12-13"
+    },
+    {
+      "headline": "Ex-OpenAI and Anthropic safety staff back California bill to slow frontier AI",
+      "label": "RUMOR",
+      "date": "2026-12-13"
+    },
+    {
+      "headline": "Vance to warn CEOs of an 'anti-AI revolution' unless AI gains are shared with workers",
+      "label": "JUDGEMENT",
+      "date": "2026-12-13"
     }
   ],
-  "last_sent": "2026-12-12"
+  "last_sent": "2026-12-13"
 }
