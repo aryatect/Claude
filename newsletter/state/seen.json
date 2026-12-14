@@ -111,7 +111,8 @@
     "Minis (AI coworker agents)",
     "Chip diversion",
     "Preparedness Framework",
-    "Transformer"
+    "Transformer",
+    "Diffusion model"
   ],
   "news": [
     {
@@ -1095,11 +1096,6 @@
       "date": "2026-12-11"
     },
     {
-      "headline": "OpenAI launches GPT-6.3 Astra with native audio-video understanding and a Persistent mode",
-      "label": "FACT",
-      "date": "2026-12-12"
-    },
-    {
       "headline": "Nscale reportedly pauses West Virginia data center linked to Anthropic",
       "label": "FACT",
       "date": "2026-12-12"
@@ -1118,7 +1114,22 @@
       "headline": "Vance to warn CEOs of an 'anti-AI revolution' unless AI gains are shared with workers",
       "label": "JUDGEMENT",
       "date": "2026-12-13"
+    },
+    {
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio-video understanding and a Persistent mode",
+      "label": "FACT",
+      "date": "2026-12-14"
+    },
+    {
+      "headline": "Anthropic CEO says none of its models is too dangerous to release",
+      "label": "RUMOR",
+      "date": "2026-12-14"
+    },
+    {
+      "headline": "Instinct AI agent leaves WhatsApp in most regions as UK regulator weighs action on Meta",
+      "label": "FACT",
+      "date": "2026-12-14"
     }
   ],
-  "last_sent": "2026-12-13"
+  "last_sent": "2026-12-14"
 }
