@@ -112,7 +112,8 @@
     "Chip diversion",
     "Preparedness Framework",
     "Transformer",
-    "Diffusion model"
+    "Diffusion model",
+    "Audio-visual agent"
   ],
   "news": [
     {
@@ -1129,7 +1130,17 @@
       "headline": "Instinct AI agent leaves WhatsApp in most regions as UK regulator weighs action on Meta",
       "label": "FACT",
       "date": "2026-12-14"
+    },
+    {
+      "headline": "OpenAI launches Skydive, a voice-controlled computer-use feature for the ChatGPT desktop app",
+      "label": "FACT",
+      "date": "2026-12-15"
+    },
+    {
+      "headline": "Nvidia reportedly halts China shipments of AI chips that comply with US export rules",
+      "label": "RUMOR",
+      "date": "2026-12-15"
     }
   ],
-  "last_sent": "2026-12-14"
+  "last_sent": "2026-12-15"
 }
