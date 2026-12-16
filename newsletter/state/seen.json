@@ -113,7 +113,8 @@
     "Preparedness Framework",
     "Transformer",
     "Diffusion model",
-    "Audio-visual agent"
+    "Audio-visual agent",
+    "WAICO (World AI Cooperation Organization)"
   ],
   "news": [
     {
@@ -1140,7 +1141,17 @@
       "headline": "Nvidia reportedly halts China shipments of AI chips that comply with US export rules",
       "label": "RUMOR",
       "date": "2026-12-15"
+    },
+    {
+      "headline": "Xi uses G20 to promote China's AI cooperation body and court US allies on AI rules",
+      "label": "RUMOR",
+      "date": "2026-12-16"
+    },
+    {
+      "headline": "Trump's cyber director pick owns Anthropic stock after helping Pentagon blacklist the company",
+      "label": "RUMOR",
+      "date": "2026-12-16"
     }
   ],
-  "last_sent": "2026-12-15"
+  "last_sent": "2026-12-16"
 }
