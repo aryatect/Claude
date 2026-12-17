@@ -114,7 +114,8 @@
     "Transformer",
     "Diffusion model",
     "Audio-visual agent",
-    "WAICO (World AI Cooperation Organization)"
+    "WAICO (World AI Cooperation Organization)",
+    "Fairwind Beacon"
   ],
   "news": [
     {
@@ -1151,7 +1152,22 @@
       "headline": "Trump's cyber director pick owns Anthropic stock after helping Pentagon blacklist the company",
       "label": "RUMOR",
       "date": "2026-12-16"
+    },
+    {
+      "headline": "Four states sue Anthropic, OpenAI, Meta, SpaceX and Alphabet, seeking to halt frontier AI development",
+      "label": "FACT",
+      "date": "2026-12-17"
+    },
+    {
+      "headline": "Google launches Gemini Titanium, its first dedicated frontier cyber model, with partner-only access",
+      "label": "FACT",
+      "date": "2026-12-17"
+    },
+    {
+      "headline": "Microsoft and Amazon join Trump's voluntary AI safety accord",
+      "label": "RUMOR",
+      "date": "2026-12-17"
     }
   ],
-  "last_sent": "2026-12-16"
+  "last_sent": "2026-12-17"
 }
