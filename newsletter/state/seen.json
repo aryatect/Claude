@@ -115,7 +115,8 @@
     "Diffusion model",
     "Audio-visual agent",
     "WAICO (World AI Cooperation Organization)",
-    "Fairwind Beacon"
+    "Fairwind Beacon",
+    "Claude Conjectures"
   ],
   "news": [
     {
@@ -1167,7 +1168,22 @@
       "headline": "Microsoft and Amazon join Trump's voluntary AI safety accord",
       "label": "RUMOR",
       "date": "2026-12-17"
+    },
+    {
+      "headline": "Anthropic releases Claude Conjectures, AI-found biology leads, with up to $100 million in grants",
+      "label": "FACT",
+      "date": "2026-12-18"
+    },
+    {
+      "headline": "Anthropic adds Claude quick write dictation and lets voice mode carry out tasks",
+      "label": "FACT",
+      "date": "2026-12-18"
+    },
+    {
+      "headline": "Meta opens Muse Realtime Voice, a speech-to-speech model, to developers",
+      "label": "RUMOR",
+      "date": "2026-12-18"
     }
   ],
-  "last_sent": "2026-12-17"
+  "last_sent": "2026-12-18"
 }
