@@ -116,7 +116,8 @@
     "Audio-visual agent",
     "WAICO (World AI Cooperation Organization)",
     "Fairwind Beacon",
-    "Claude Conjectures"
+    "Claude Conjectures",
+    "Worker model"
   ],
   "news": [
     {
@@ -1183,7 +1184,27 @@
       "headline": "Meta opens Muse Realtime Voice, a speech-to-speech model, to developers",
       "label": "RUMOR",
       "date": "2026-12-18"
+    },
+    {
+      "headline": "Google launches Gemini Helium, a low-cost model aimed at coding",
+      "label": "FACT",
+      "date": "2026-12-19"
+    },
+    {
+      "headline": "OpenAI adds live video chat to ChatGPT with GPT-Live-1.2",
+      "label": "FACT",
+      "date": "2026-12-19"
+    },
+    {
+      "headline": "Nvidia is making AI cloud providers police their customers' customers, documents show",
+      "label": "RUMOR",
+      "date": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic closes above $2 trillion market cap and is set to join the Nasdaq-100",
+      "label": "RUMOR",
+      "date": "2026-12-19"
     }
   ],
-  "last_sent": "2026-12-18"
+  "last_sent": "2026-12-19"
 }
