@@ -117,7 +117,8 @@
     "WAICO (World AI Cooperation Organization)",
     "Fairwind Beacon",
     "Claude Conjectures",
-    "Worker model"
+    "Worker model",
+    "Compute multiplier"
   ],
   "news": [
     {
@@ -1204,7 +1205,17 @@
       "headline": "Anthropic closes above $2 trillion market cap and is set to join the Nasdaq-100",
       "label": "RUMOR",
       "date": "2026-12-19"
+    },
+    {
+      "headline": "Anthropic expands Claude safeguards on AI research, blocking pretraining research starting with its next Opus model",
+      "label": "FACT",
+      "date": "2026-12-20"
+    },
+    {
+      "headline": "Meta's Muse Video 2 reportedly overtakes Google as the highest scoring AI video model",
+      "label": "RUMOR",
+      "date": "2026-12-20"
     }
   ],
-  "last_sent": "2026-12-19"
+  "last_sent": "2026-12-20"
 }
