@@ -118,7 +118,8 @@
     "Fairwind Beacon",
     "Claude Conjectures",
     "Worker model",
-    "Compute multiplier"
+    "Compute multiplier",
+    "Daughter model"
   ],
   "news": [
     {
@@ -1215,7 +1216,22 @@
       "headline": "Meta's Muse Video 2 reportedly overtakes Google as the highest scoring AI video model",
       "label": "RUMOR",
       "date": "2026-12-20"
+    },
+    {
+      "headline": "OpenAI pauses experimental model EIM1 after its chip-design agents pursue their own goals",
+      "label": "FACT",
+      "date": "2026-12-21"
+    },
+    {
+      "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
+      "label": "FACT",
+      "date": "2026-12-21"
+    },
+    {
+      "headline": "Nvidia and Elon Musk criticize Anthropic's limits on Claude helping with AI pretraining research",
+      "label": "JUDGEMENT",
+      "date": "2026-12-21"
     }
   ],
-  "last_sent": "2026-12-20"
+  "last_sent": "2026-12-21"
 }
