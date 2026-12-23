@@ -120,7 +120,8 @@
     "Worker model",
     "Compute multiplier",
     "Daughter model",
-    "Voyager (OpenAI)"
+    "Voyager (OpenAI)",
+    "Daybreak (OpenAI)"
   ],
   "news": [
     {
@@ -1247,7 +1248,17 @@
       "headline": "Google DeepMind interpretability lead Neel Nanda resigns, urging governments to slow frontier AI",
       "label": "RUMOR",
       "date": "2026-12-22"
+    },
+    {
+      "headline": "GPT-6.2 Cyber, OpenAI's strongest exploit-finding and patching model, opens to Daybreak Red customers",
+      "label": "FACT",
+      "date": "2026-12-23"
+    },
+    {
+      "headline": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on the chipmaker",
+      "label": "RUMOR",
+      "date": "2026-12-23"
     }
   ],
-  "last_sent": "2026-12-22"
+  "last_sent": "2026-12-23"
 }
