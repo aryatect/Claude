@@ -121,7 +121,8 @@
     "Compute multiplier",
     "Daughter model",
     "Voyager (OpenAI)",
-    "Daybreak (OpenAI)"
+    "Daybreak (OpenAI)",
+    "Rogue internal deployment"
   ],
   "news": [
     {
@@ -1240,11 +1241,6 @@
       "date": "2026-12-22"
     },
     {
-      "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
-      "label": "FACT",
-      "date": "2026-12-22"
-    },
-    {
       "headline": "Google DeepMind interpretability lead Neel Nanda resigns, urging governments to slow frontier AI",
       "label": "RUMOR",
       "date": "2026-12-22"
@@ -1258,7 +1254,17 @@
       "headline": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on the chipmaker",
       "label": "RUMOR",
       "date": "2026-12-23"
+    },
+    {
+      "headline": "METR says humans alone cannot monitor the AI agents running inside Anthropic",
+      "label": "FACT",
+      "date": "2026-12-24"
+    },
+    {
+      "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
+      "label": "FACT",
+      "date": "2026-12-24"
     }
   ],
-  "last_sent": "2026-12-23"
+  "last_sent": "2026-12-24"
 }
