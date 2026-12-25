@@ -122,7 +122,8 @@
     "Daughter model",
     "Voyager (OpenAI)",
     "Daybreak (OpenAI)",
-    "Rogue internal deployment"
+    "Rogue internal deployment",
+    "Common limits"
   ],
   "news": [
     {
@@ -1264,7 +1265,12 @@
       "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
       "label": "FACT",
       "date": "2026-12-24"
+    },
+    {
+      "headline": "Sam Altman publicly calls for a new federal agency to oversee frontier AI",
+      "label": "FACT",
+      "date": "2026-12-25"
     }
   ],
-  "last_sent": "2026-12-24"
+  "last_sent": "2026-12-25"
 }
