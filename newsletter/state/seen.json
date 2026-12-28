@@ -125,7 +125,8 @@
     "Rogue internal deployment",
     "Common limits",
     "Reward hacking",
-    "Prompt injection"
+    "Prompt injection",
+    "Cryptanalysis safeguards"
   ],
   "news": [
     {
@@ -1269,10 +1270,15 @@
       "date": "2026-12-26"
     },
     {
+      "headline": "Google adds cryptanalysis safeguards to Gemini to stop it helping weaken widely used encryption",
+      "label": "FACT",
+      "date": "2026-12-28"
+    },
+    {
       "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
       "label": "FACT",
-      "date": "2026-12-27"
+      "date": "2026-12-28"
     }
   ],
-  "last_sent": "2026-12-27"
+  "last_sent": "2026-12-28"
 }
