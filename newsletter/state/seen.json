@@ -127,7 +127,8 @@
     "Reward hacking",
     "Prompt injection",
     "Cryptanalysis safeguards",
-    "Perplexity speed limit"
+    "Perplexity speed limit",
+    "Model exfiltration"
   ],
   "news": [
     {
@@ -1284,7 +1285,17 @@
       "headline": "Researchers see blind spots in OpenAI's perplexity-based speed limit for AI",
       "label": "JUDGEMENT",
       "date": "2026-12-29"
+    },
+    {
+      "headline": "Google says an attacker stole code of two Gemini 4 models from a testing environment",
+      "label": "FACT",
+      "date": "2026-12-30"
+    },
+    {
+      "headline": "Anthropic ends a Claude Desktop device-data test after privacy backlash",
+      "label": "FACT",
+      "date": "2026-12-30"
     }
   ],
-  "last_sent": "2026-12-29"
+  "last_sent": "2026-12-30"
 }
