@@ -128,7 +128,8 @@
     "Prompt injection",
     "Cryptanalysis safeguards",
     "Perplexity speed limit",
-    "Model exfiltration"
+    "Model exfiltration",
+    "Catastrophic forgetting"
   ],
   "news": [
     {
@@ -1277,11 +1278,6 @@
       "date": "2026-12-28"
     },
     {
-      "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
-      "label": "FACT",
-      "date": "2026-12-28"
-    },
-    {
       "headline": "Researchers see blind spots in OpenAI's perplexity-based speed limit for AI",
       "label": "JUDGEMENT",
       "date": "2026-12-29"
@@ -1295,7 +1291,17 @@
       "headline": "Anthropic ends a Claude Desktop device-data test after privacy backlash",
       "label": "FACT",
       "date": "2026-12-30"
+    },
+    {
+      "headline": "Microsoft AI chief Mustafa Suleyman publishes 15 predictions for AI in 2027, warning of rogue agents",
+      "label": "JUDGEMENT",
+      "date": "2026-12-31"
+    },
+    {
+      "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
+      "label": "FACT",
+      "date": "2026-12-31"
     }
   ],
-  "last_sent": "2026-12-30"
+  "last_sent": "2026-12-31"
 }
