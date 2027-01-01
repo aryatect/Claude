@@ -129,7 +129,8 @@
     "Cryptanalysis safeguards",
     "Perplexity speed limit",
     "Model exfiltration",
-    "Catastrophic forgetting"
+    "Catastrophic forgetting",
+    "Fine-tuning"
   ],
   "news": [
     {
@@ -1303,5 +1304,5 @@
       "date": "2026-12-31"
     }
   ],
-  "last_sent": "2026-12-31"
+  "last_sent": "2027-01-01"
 }
