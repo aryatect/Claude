@@ -130,7 +130,8 @@
     "Perplexity speed limit",
     "Model exfiltration",
     "Catastrophic forgetting",
-    "Fine-tuning"
+    "Fine-tuning",
+    "Critical safety incident"
   ],
   "news": [
     {
@@ -739,11 +740,6 @@
       "date": "2026-11-11"
     },
     {
-      "headline": "New York opens RAISE Act registration portal for frontier AI developers",
-      "label": "RUMOR",
-      "date": "2026-11-11"
-    },
-    {
       "headline": "Australia to create an AI safety regulator with mandatory incident reporting",
       "label": "RUMOR",
       "date": "2026-11-11"
@@ -1289,11 +1285,6 @@
       "date": "2026-12-30"
     },
     {
-      "headline": "Anthropic ends a Claude Desktop device-data test after privacy backlash",
-      "label": "FACT",
-      "date": "2026-12-30"
-    },
-    {
       "headline": "Microsoft AI chief Mustafa Suleyman publishes 15 predictions for AI in 2027, warning of rogue agents",
       "label": "JUDGEMENT",
       "date": "2026-12-31"
@@ -1302,7 +1293,22 @@
       "headline": "US Senate unanimously passes AI chip export control bills and sends them to the House",
       "label": "FACT",
       "date": "2026-12-31"
+    },
+    {
+      "headline": "New York opens RAISE Act registration portal for frontier AI developers",
+      "label": "FACT",
+      "date": "2027-01-02"
+    },
+    {
+      "headline": "OpenAI says its Codex desktop app uploaded users' unsaved code by mistake",
+      "label": "RUMOR",
+      "date": "2027-01-02"
+    },
+    {
+      "headline": "Anthropic ends a Claude Desktop device-data test after privacy backlash",
+      "label": "FACT",
+      "date": "2027-01-02"
     }
   ],
-  "last_sent": "2027-01-01"
+  "last_sent": "2027-01-02"
 }
